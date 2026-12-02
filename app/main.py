@@ -3,6 +3,7 @@ import logging
 
 from fastapi import Depends, FastAPI, File, Request, UploadFile, status
 from fastapi.responses import JSONResponse
+from fastapi.responses import RedirectResponse
 
 from app.config import settings
 from app.errors import AppError, PayloadTooLargeError
@@ -119,3 +120,7 @@ def ask_question(
         query=body.query,
         doc_ids=body.document_ids,
     )
+
+@app.get("/", include_in_schema=False)
+def root() -> RedirectResponse:
+    return RedirectResponse(url="/docs")

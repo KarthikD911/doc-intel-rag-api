@@ -251,3 +251,14 @@ Eight layers across extraction and QA work together to prevent unsupported claim
 | 6 | Incomplete or inconsistent document | `test_inconsistent_document_metadata`; upload `sample_docs/inconsistent_agreement.txt` (`notice_period: null`, `effective_date: null`, conflict in `inconsistencies`) |
 | 7 | LLM API failure | `test_llm_unavailable_during_upload_still_searchable` (`201 processed_without_metadata` + `/search` works) and `test_llm_unavailable_during_ask_returns_503` (`503`) |
 | 8 | Valid source references | `test_ask_answerable_with_verified_source` & `test_fabricated_quote_falls_back_to_real_chunk` (`quote_verified`, `chunk_id` prefix, PDF `page`) |
+
+## Test & Evaluation Results
+
+- **Offline Unit & API Integration Tests (`pytest -v`):** **25/25 passed** in `0.46s`
+- **End-to-End Live RAG Evaluation (`python eval/run_eval.py --seed`):** **10/10 (100.0%)**
+  - Single-document PDF/TXT & paraphrased queries (`Q01`–`Q07`): **7/7 PASS**
+  - Cross-document comparison via Hybrid Search (`Q08`): **PASS**
+  - Gate 1 off-topic local refusal (`Q09`): **PASS (`96 ms`, zero LLM calls)**
+  - Gate 2 missing-fact refusal (`Q10`): **PASS**
+
+Full test outputs are recorded in [`TEST_RESULTS.md`](./TEST_RESULTS.md).
