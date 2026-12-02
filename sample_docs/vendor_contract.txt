@@ -1,0 +1,28 @@
+MASTER VENDOR SERVICES AGREEMENT
+
+This Master Vendor Services Agreement ("Agreement") is entered into effective 2025-11-01 between ABC Technologies Private Limited ("Client") and Meridian Supply Solutions LLP ("Vendor").
+
+1. SCOPE OF SERVICES AND DELIVERY OBLIGATIONS
+Meridian Supply Solutions LLP agrees to supply managed cloud infrastructure hardware, workstation procurement, and quarterly security firmware audits for Client offices in Bengaluru and Mumbai.
+Delivery Obligations:
+- Standard hardware orders must be delivered within ten (10) business days of a confirmed purchase order.
+- Critical replacement components must be dispatched within twenty-four (24) hours under the Priority Support tier.
+- Every shipment must include serialized asset tags, manufacturer warranty certificates, and a signed delivery challan.
+- Vendor must maintain an on-time delivery rate of at least 98% measured quarterly; falling below 95% entitles Client to a 5% service credit on the quarterly management fee.
+
+2. PRICING AND PAYMENT TERMS
+2.1 Invoicing. Vendor shall issue itemized GST-compliant invoices upon verified delivery and written acceptance by Client's Operations team.
+2.2 Payment Terms. All undisputed invoices are payable on Net 30 terms (within thirty (30) calendar days from the date of invoice receipt) via electronic bank transfer.
+2.3 Late Payment Fee. Any undisputed balance remaining unpaid past the Net 30 due date shall accrue a late fee of 1.5% per month (1.5% monthly late fee), calculated pro rata until paid in full.
+2.4 Disputed Amounts. Client must notify Vendor in writing within ten (10) business days of receiving an invoice to dispute any line item; undisputed portions remain due under Net 30 terms.
+
+3. WARRANTIES AND INDEMNIFICATION
+Vendor warrants that all supplied hardware is new, free from material defects for twenty-four (24) months, and free of third-party liens. Vendor shall indemnify Client against third-party intellectual property infringement claims arising from Vendor-supplied deliverables.
+
+4. CONFIDENTIALITY AND DATA PROTECTION
+Both parties shall treat commercial pricing schedules, network topologies, and operational records as strictly confidential and limit access to personnel on a need-to-know basis.
+
+5. TERM AND TERMINATION
+This Agreement remains in effect for an initial term of two (2) years from 2025-11-01. Either party may terminate for convenience upon forty-five (45) days written notice, or immediately upon material breach not cured within fifteen (15) days of written notice.
+
+Executed by authorized representatives of ABC Technologies Private Limited and Meridian Supply Solutions LLP.

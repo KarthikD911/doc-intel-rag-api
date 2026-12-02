@@ -1,0 +1,33 @@
+EMPLOYMENT AGREEMENT (DRAFT)
+
+This Employment Agreement is made between NovaTech Labs Pvt Ltd ("Company") and Rahul Verma ("Employee"). Note: The commencement and effective date of this agreement has not yet been finalized and is intentionally left blank pending background verification.
+
+Clause 1 - Role and Responsibilities
+The Employee joins NovaTech Labs Pvt Ltd as a Product Data Analyst. Key responsibilities include building SQL reporting pipelines, analyzing weekly customer retention funnels, maintaining executive dashboards, and documenting metric definitions across engineering and finance teams.
+
+Clause 2 - Probation and Notice Period
+During regular employment, either the Company or the Employee may terminate this Agreement by providing 30 days written notice to the other party.
+
+Clause 3 - Confidentiality
+The Employee agrees to safeguard all non-public business metrics, source code, customer records, and internal strategy documents belonging to NovaTech Labs Pvt Ltd both during and after employment.
+
+Clause 4 - Intellectual Property
+All analytical scripts, dashboards, documentation, and tools created by the Employee during employment belong solely to NovaTech Labs Pvt Ltd.
+
+Clause 5 - Code of Conduct
+The Employee shall adhere to all workplace ethics, information security, and acceptable device usage guidelines published by Human Resources.
+
+Clause 6 - Work Schedule
+Standard work hours are Monday through Friday, 9:30 AM to 6:30 PM IST, with remote work allowed up to two days per week upon manager approval.
+
+Clause 7 - Equipment Return
+All Company laptops, security keys, and physical badges must be returned in working condition on or before the final working day.
+
+Clause 8 - Non-Disparagement
+Neither party shall knowingly make false or defamatory statements regarding the other party following separation.
+
+Clause 9 - Separation and Exit Notice
+Notwithstanding earlier administrative procedures, permanent employees resigning from NovaTech Labs Pvt Ltd are strictly required to serve a 60 days notice period prior to release and full-and-final settlement.
+
+Clause 10 - Governing Law
+This Agreement is governed by the laws of India with jurisdiction in Pune, Maharashtra.

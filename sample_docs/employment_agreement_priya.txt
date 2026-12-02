@@ -1,0 +1,27 @@
+EMPLOYMENT AGREEMENT
+
+This Employment Agreement is executed on 2026-02-15 ("Effective Date") between Vertex Cloud Systems India Pvt Ltd ("Company") and Priya Sharma ("Employee").
+
+1. ROLE AND RESPONSIBILITIES
+Priya Sharma is appointed as Lead Machine Learning Engineer within the Applied AI Division based in Hyderabad. Core responsibilities include:
+- Leading the design, evaluation, and deployment of enterprise NLP and retrieval models.
+- Establishing model monitoring benchmarks, latency budgets, and hallucination evaluation suites.
+- Collaborating with product managers to translate enterprise customer requirements into technical roadmaps.
+- Conducting architecture reviews and ensuring compliance with data privacy standards across training datasets.
+
+2. CONFIDENTIALITY
+The Employee shall maintain strict confidentiality over all proprietary model weights, training pipelines, customer datasets, commercial proposals, and internal research belonging to Vertex Cloud Systems India Pvt Ltd. This obligation survives termination of employment for five (5) years.
+
+3. INTELLECTUAL PROPERTY
+All inventions, software code, model architectures, evaluation harnesses, and technical documentation produced by the Employee in the scope of employment belong exclusively to Vertex Cloud Systems India Pvt Ltd. The Employee agrees to assign all right, title, and interest in such work product to the Company.
+
+4. TERMINATION AND NOTICE PERIOD
+Either party may terminate this Employment Agreement without cause by giving ninety (90) days prior written notice (90 days notice period) to the other party. The Company reserves the right to place the Employee on garden leave during the notice period while continuing standard compensation. Immediate termination without notice applies in cases of willful misconduct, data theft, or material breach of confidentiality.
+
+5. NON-SOLICITATION
+For twelve (12) months following separation, the Employee shall not directly solicit employees or active enterprise clients of Vertex Cloud Systems India Pvt Ltd.
+
+6. GOVERNING LAW
+This Agreement is governed by the laws of India, with disputes subject to the courts in Hyderabad, Telangana.
+
+Signed on 2026-02-15 by Vertex Cloud Systems India Pvt Ltd and Priya Sharma.

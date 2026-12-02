@@ -1,0 +1,85 @@
+[
+    {
+      "id": "Q01",
+      "category": "single_doc_pdf",
+      "question": "What is John Doe's notice period?",
+      "expected_answerable": true,
+      "expected_substrings": ["60|sixty"],
+      "expected_sources": ["employment_agreement_john.pdf"]
+    },
+    {
+      "id": "Q02",
+      "category": "paraphrased_pdf",
+      "question": "How long after leaving ABC Technologies must John keep company secrets confidential?",
+      "expected_answerable": true,
+      "expected_substrings": ["3|three", "year"],
+      "expected_sources": ["employment_agreement_john.pdf"]
+    },
+    {
+      "id": "Q03",
+      "category": "single_doc_pdf",
+      "question": "How many days per week is John Doe required to work on-site at the Bengaluru office?",
+      "expected_answerable": true,
+      "expected_substrings": ["3|three"],
+      "expected_sources": ["employment_agreement_john.pdf"]
+    },
+    {
+      "id": "Q04",
+      "category": "single_doc_txt",
+      "question": "What is the notice period in Priya Sharma's employment agreement?",
+      "expected_answerable": true,
+      "expected_substrings": ["90|ninety"],
+      "expected_sources": ["employment_agreement_priya.txt"]
+    },
+    {
+      "id": "Q05",
+      "category": "single_doc_txt",
+      "question": "How long does Priya Sharma's non-solicitation restriction last after separation?",
+      "expected_answerable": true,
+      "expected_substrings": ["12|twelve", "month"],
+      "expected_sources": ["employment_agreement_priya.txt"]
+    },
+    {
+      "id": "Q06",
+      "category": "vendor_terms",
+      "question": "What are the payment terms and late payment fee in the vendor contract?",
+      "expected_answerable": true,
+      "expected_substrings": ["net 30|30", "1.5%"],
+      "expected_sources": ["vendor_contract.txt"]
+    },
+    {
+      "id": "Q07",
+      "category": "vendor_sla",
+      "question": "How quickly must critical replacement hardware components be dispatched under Priority Support?",
+      "expected_answerable": true,
+      "expected_substrings": ["24|twenty-four", "hour"],
+      "expected_sources": ["vendor_contract.txt"]
+    },
+    {
+      "id": "Q08",
+      "category": "multi_doc",
+      "question": "Compare the notice periods of John Doe and Priya Sharma.",
+      "expected_answerable": true,
+      "expected_substrings": ["60", "90"],
+      "expected_sources": [
+        "employment_agreement_john.pdf",
+        "employment_agreement_priya.txt"
+      ]
+    },
+    {
+      "id": "Q09",
+      "category": "gate1_off_topic",
+      "question": "What is the recipe for masala dosa?",
+      "expected_answerable": false,
+      "expected_substrings": [],
+      "expected_sources": []
+    },
+    {
+      "id": "Q10",
+      "category": "gate2_missing_fact",
+      "question": "What is John Doe's annual salary at ABC Technologies?",
+      "expected_answerable": false,
+      "expected_substrings": [],
+      "expected_sources": []
+    }
+  ]
